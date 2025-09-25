@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tourist Places</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <!-- Navigation bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <i class="bi bi-emoji-sunglasses-fill fs-5 me-2"></i>
+      <a class="navbar-brand" href="../index.html">Rennard Filbert</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="../profile/profile.html">Profile</a></li>
+          <li class="nav-item"><a class="nav-link" href="../hometown/hometown.html">Hometown</a></li>
+          <li class="nav-item"><a class="nav-link" href="../food/food.html">Local Food</a></li>
+          <li class="nav-item"><a class="nav-link active" href="tourist.html">Tourist Places</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero-tourist text-center d-flex align-items-center justify-content-center">
+    <div class="container">
+      <h1>Tourist Places in Surabaya</h1>
+      <p>Explore the cultural heritage, natural beauty, and modern lifestyle of the city</p>
+    </div>
+  </section>
+
+  <!-- Sections -->
+  <section class="tourist-section py-5">
+    <div class="container">
+
+      <!-- History & Culture -->
+      <div class="mb-5">
+        <h2 class="section-title">History & Culture</h2>
+        <div id="carouselHistory" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="../images/tugu_pahlawan2.jpg" class="d-block w-100 tourist-img" alt="Tugu Pahlawan">
+              <div class="carousel-caption">
+                <h5>Tugu Pahlawan</h5>
+                <p>The Heroes Monument, symbolizing Surabaya's spirit of independence.</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="../images/alun-alun.webp" class="d-block w-100 tourist-img" alt="Balai Pemuda dan Alun-alun">
+              <div class="carousel-caption">
+                <h5>Balai Pemuda and Alun-alun</h5>
+                <p>Balai Pemuda is a historic cultural center in Surabaya, often used for art performances, exhibitions, and community events.</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="../images/chengho.jpg" class="d-block w-100 tourist-img" alt="Masjid Cheng Ho">
+              <div class="carousel-caption">
+                <h5>Masjid Cheng Ho</h5>
+                <p>Cheng Ho Mosque is a unique mosque inspired by Chinese architectural style, built to honor Admiral Cheng Ho’s legacy.</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="../images/kotatua.jpeg" class="d-block w-100 tourist-img" alt="Masjid Cheng Ho">
+              <div class="carousel-caption">
+                <h5>Masjid Cheng Ho</h5>
+                <p>Cheng Ho Mosque is a unique mosque inspired by Chinese architectural style, built to honor Admiral Cheng Ho’s legacy.</p>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselHistory" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselHistory" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Nature & Parks -->
+      <div class="mb-5">
+        <h2 class="section-title">Nature & Parks</h2>
+        <div id="carouselNature" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="../images/surabayazoo.jpg" class="d-block w-100 tourist-img" alt="Surabaya Zoo">
+              <div class="carousel-caption">
+                <h5>Surabaya Zoo</h5>
+                <p>One of the oldest zoos in Southeast Asia with a wide collection of animals.</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="../images/mangrove.jpg" class="d-block w-100 tourist-img" alt="Mangrove Ecotourism">
+              <div class="carousel-caption">
+                <h5>Mangrove Ecotourism</h5>
+                <p>A refreshing green escape along Surabaya's coastline.</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="../images/tamanbungkul.jpg" class="d-block w-100 tourist-img" alt="Bungkul park">
+              <div class="carousel-caption">
+                <h5>Bungkul Park</h5>
+                <p>Bungkul Park is a lively urban park in Surabaya, known as a community hub for recreation, street food, and cultural activities.</p>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselNature" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselNature" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Modern Landmarks -->
+      <div class="mb-5">
+        <h2 class="section-title">Modern Landmarks</h2>
+        <div id="carouselModern" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="../images/suramadu2.jpg" class="d-block w-100 tourist-img" alt="Suramadu Bridge">
+              <div class="carousel-caption">
+                <h5>Suramadu Bridge</h5>
+                <p>The longest bridge in Indonesia, connecting Surabaya and Madura Island.</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="../images/kapalselam.jpg" class="d-block w-100 tourist-img" alt="Submarine Monument">
+              <div class="carousel-caption">
+                <h5>Submarine Monument</h5>
+                <p>A real submarine transformed into a museum by the river.</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="../images/landmark3.jpeg" class="d-block w-100 tourist-img" alt="Patung Suro dan Boyo">
+              <div class="carousel-caption">
+                <h5>Suro and Boyo Statue</h5>
+                <p>The Suro and Boyo Statue is the iconic landmark of Surabaya, symbolizing the legendary battle between a shark (Suro) and a crocodile (Boyo).</p>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselModern" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselModern" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Shopping & Culinary -->
+      <div>
+        <h2 class="section-title">Shopping & Culinary</h2>
+        <div id="carouselShopping" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="../images/tunjunganplaza.jpg" class="d-block w-100 tourist-img" alt="Tunjungan Plaza">
+              <div class="carousel-caption">
+                <h5>Tunjungan Plaza</h5>
+                <p>One of the largest shopping malls in Indonesia, located in Surabaya’s heart.</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="../images/pasar_atom.jpg" class="d-block w-100 tourist-img" alt="Pasar Atom">
+              <div class="carousel-caption">
+                <h5>Pasar Atom</h5>
+                <p>A legendary shopping center famous for traditional snacks and jewelry.</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="../images/pakuwonmall2.jpeg" class="d-block w-100 tourist-img" alt="Pakuwon Mall">
+              <div class="carousel-caption">
+                <h5>Pakuwon Mall</h5>
+                <p>Pakuwon Mall is the largest shopping mall in Indonesia, offering a wide variety of stores, dining, and entertainment.</p>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselShopping" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselShopping" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container text-center">
+      <p class="mb-1">&copy; 2025 Rennard Filbert Tanjaya. All rights reserved.</p>
+      <div class="d-flex justify-content-center gap-3 mb-2">
+        <a href="https://github.com/renatt07" target="_blank" class="text-white text-decoration-none">
+          <i class="bi bi-github fs-4"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/rennard-filbert-ba128a325/" target="_blank" class="text-white text-decoration-none">
+          <i class="bi bi-linkedin fs-4"></i>
+        </a>
+        <a href="https://www.instagram.com/rennard_filbert/" class="text-white text-decoration-none">
+          <i class="bi bi-instagram fs-4"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

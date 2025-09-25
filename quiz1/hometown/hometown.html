@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hometown</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <!-- Navigation bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <i class="bi bi-emoji-sunglasses-fill fs-5 me-2"></i>
+      <a class="navbar-brand" href="../index.html">Rennard Filbert</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="../profile/profile.html">Profile</a></li>
+          <li class="nav-item"><a class="nav-link active" href="hometown.html">Hometown</a></li>
+          <li class="nav-item"><a class="nav-link" href="../food/food.html">Local Food</a></li>
+          <li class="nav-item"><a class="nav-link" href="../tourist/tourist.html">Tourist Places</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-hometown">
+    <div class="container text-center">
+      <h1>Surabaya</h1>
+      <p>The City of Heroes, full of history, iconic features, and modern development.</p>
+    </div>
+  </section>
+
+<!-- Highlights Section -->
+<section class="highlights-hometown py-5">
+  <div class="container">
+    <div class="row g-4 mt-4">
+      
+      <!-- History -->
+      <div class="col-md-6 highlight-text-hometown">
+        <div class="cap-box p-4">
+          <div class="col-md-6 highlight-img-hometown">
+            <img src="../images/tugu_pahlawan.jpg" alt="Tugu Pahlawan">
+          </div>
+          <h2>Surabaya History</h2>
+          <p>Surabaya is known as the City of Heroes for its crucial role in Indonesia’s fight for independence.</p>
+          <button class="btn-detail" onclick="openModal('modalHistory')">See Details</button>
+        </div>
+      </div>
+
+      <!-- Icon -->
+      <div class="col-md-6 highlight-text-hometown">
+        <div class="cap-box p-4">
+          <div class="col-md-6 highlight-img-hometown">
+            <img src="../images/landmark.jpg" alt="Patung Suro dan Boyo">
+          </div>
+          <h2>Surabaya City Icon</h2>
+          <p>The Suro and Boyo Statue—a shark and a crocodile—represents the origin of the city’s name and has become its cultural landmark.</p>
+          <button class="btn-detail" onclick="openModal('modalIcon')">See Details</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Modal Sejarah -->
+<div id="modalHistory" class="custom-modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modalHistory')">&times;</span>
+    <h2>Surabaya History</h2>
+    <p>Surabaya is famously known as the City of Heroes because of its important role in Indonesia’s struggle for independence. 
+      The city became a historical symbol after the Battle of Surabaya in November 1945, when local fighters bravely resisted 
+      colonial forces despite limited resources. This event left a deep mark on the nation’s memory and is celebrated as one of 
+      the milestones of Indonesian independence. Today, monuments like the Heroes Monument (Tugu Pahlawan) remind people of the 
+      courage and sacrifices of the past.</p>
+  </div>
+</div>
+
+<!-- Modal Ikon -->
+<div id="modalIcon" class="custom-modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modalIcon')">&times;</span>
+    <h2>Surabaya City Icon</h2>
+    <p>One of the most iconic symbols of Surabaya is the Suro and Boyo Statue, depicting a shark (Suro) and a crocodile (Boyo). 
+      According to legend, the two creatures fought fiercely to prove dominance, and their battle became the origin of the name 
+      “Surabaya” (Suro + Boyo). Beyond mythology, the statue represents strength, resilience, and the spirit of Surabaya’s people. 
+      It has become a cultural landmark and a must-see attraction for visitors to the city.</p>
+  </div>
+</div>
+  
+  <!-- Gallery -->
+  <section class="gallery py-5 bg2">
+    <div class="container text-center">
+      <h2 class="mb-4">Picture of Surabaya</h2>
+      <div class="row g-3">
+        <div class="col-md-3 col-6"><img src="../images/kotatua.jpeg" class="img-fluid rounded shadow gallery-img" alt="Kota Tua"></div>
+        <div class="col-md-3 col-6"><img src="../images/pakuwonmall.jpeg" class="img-fluid rounded shadow gallery-img" alt="Pakuwon Mall"></div>
+        <div class="col-md-3 col-6"><img src="../images/alun-alun.webp" class="img-fluid rounded shadow gallery-img" alt="Alun alun"></div>
+        <div class="col-md-3 col-6"><img src="../images/tunjungan.jpeg" class="img-fluid rounded shadow gallery-img" alt="Tunjungan"></div>
+      </div>
+    </div>
+  </section>
+
+     <!-- Footer -->
+  <footer>
+    <div class="container text-center">
+      <p class="mb-1">&copy; 2025 Rennard Filbert Tanjaya. All rights reserved.</p>
+      <div class="d-flex justify-content-center gap-3 mb-2">
+        <a href="https://github.com/renatt07" target="_blank" class="text-white text-decoration-none">
+          <i class="bi bi-github fs-4"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/rennard-filbert-ba128a325/" target="_blank" class="text-white text-decoration-none">
+          <i class="bi bi-linkedin fs-4"></i>
+        </a>
+        <a href="https://www.instagram.com/rennard_filbert/" class="text-white text-decoration-none">
+          <i class="bi bi-instagram fs-4"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function openModal(id) {
+      document.getElementById(id).style.display = "block";
+    }
+    function closeModal(id) {
+      document.getElementById(id).style.display = "none";
+    }
+    // Close modal if click outside content
+    window.onclick = function(event) {
+      const modals = document.querySelectorAll(".custom-modal");
+      modals.forEach(m => {
+        if (event.target === m) {
+          m.style.display = "none";
+        }
+      });
+    }
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

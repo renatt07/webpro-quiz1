@@ -1,0 +1,549 @@
+body {
+    background-color: #0a192f;
+    color: #e6f1ff;
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+.navbar {
+    background-color: #112240;
+}
+
+.navbar-brand {
+    font-size: medium;
+    font-weight: bold;
+    color: #e6f1ff !important;
+    font-family: 'Verdana', sans-serif;
+}
+
+.nav-link.active {
+    color: #0389cc !important;
+    font-family: 'Helvetica', sans-serif;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: #e6f1ff !important;
+    font-family: 'Helvetica', sans-serif;
+}
+
+.nav-link:hover {
+    color: #0389cc !important;
+}
+
+/* Homepage */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 130px;
+    padding: 80px 20px;
+    min-height: 100vh;
+    text-align: center; 
+}
+
+.photo img {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #ccd6f6;
+    box-shadow: 0 8px 30px rgba(255, 255, 255, 0.5);
+}
+
+.text {
+    max-width: 800px;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    font-weight: bold;
+    color: #64FFDA;
+    font-family: 'Poppins', sans-serif;
+}
+
+.hero p {
+    font-size: 1.75rem;
+    color: #ccd6f6;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.highlights {
+    margin-top: 50px;
+}
+
+.bg1 {
+    background-color: #112240; 
+}
+
+.bg2 {
+    background-color: #0a192f; 
+}
+
+.highlight {
+    gap: 70px;
+    padding: 60px 60px;
+    border-radius: 15px;
+}
+
+.highlight-text {
+    flex: 1;
+    color: #e6f1ff;
+}
+
+.highlight-text h2 {
+    color: #64FFDA;
+    font-size: 3rem;
+    margin-bottom: 15px;
+    font-weight: bold;
+    font-family: "Poppins", sans-serif;
+}
+
+.highlight-text p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    color: #ccd6f6;
+}
+
+.highlight-text .btn {
+    background-color: #0389cc;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.highlight-text .btn:hover {
+    background-color: #64FFDA;
+    color: #0a192f;
+}
+
+.highlight-img img {
+    width: 350px;
+    height: 270px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+
+/* Profile Page */
+
+/* Hero */
+.hero-profile {
+    background-color: #112240;
+    color: #e6f1ff;
+    padding: 100px 0;
+    min-height: 100vh;
+}
+
+.hero-profile h5 {
+    font-size: 1.5rem;
+    color: #64FFDA;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.hero-profile h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #e6f1ff;
+}
+
+.hero-profile .highlight-name {
+    color: #64FFDA;
+}
+
+.hero-profile .btn-custom {
+    background-color: #64FFDA;
+    color: #0a192f;
+    font-weight: bold;
+    border-radius: 10px;
+    padding: 10px 20px;
+}
+
+.hero-profile .btn-custom:hover {
+    background-color: #0389cc;
+    color: #fff;
+}
+
+.hero-img img {
+    width: 260px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+
+/* Profile */
+.profile-section {
+    background-color: #0a192f;
+    color: #e6f1ff;
+    flex-direction: column;
+    min-height: 400px;
+}
+
+.profile-section .section-title {
+    font-weight: bold;
+    color: #64FFDA;
+    font-size: 3rem;
+    font-family: "Poppins", sans-serif;
+}
+
+.profile-section h4 {
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+    color: #64FFDA;
+    font-family: "Helvetica", sans-serif;
+}
+
+.profile-round {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 4px solid #64FFDA;
+    object-fit: cover;
+}
+
+/* Hobby */
+.hobby-section {
+    background-color: #112240;
+    padding: 60px 20px;
+    color: #e6f1ff;
+    flex-direction: column;
+}
+
+.hobby-section h3 {
+    font-weight: bold;
+    color: #64FFDA;
+    font-size: 3rem;
+    font-family: "Poppins", sans-serif;
+    margin-bottom: 10px;
+}
+
+.hobby-section p {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+}
+
+.hobby-section .btn-custom {
+    background-color: #64FFDA;
+    color: #0a192f;
+    font-weight: bold;
+    border-radius: 10px;
+    padding: 10px 20px;
+}
+
+.hobby-section .btn-custom:hover {
+    background-color: #0389cc;
+    color: #fff;
+}
+
+.hobby-icon {
+    width: 120px;
+    filter: drop-shadow(0 5px 10px rgba(0,0,0,0.5));
+}
+
+/* Skill */
+.skill {
+    background-color: #0a192f;
+}
+
+.skill .section-title {
+    color: #64FFDA;
+    font-weight: bold;
+    font-size: 2rem;
+}
+
+.cap-box {
+    background-color: #112240;
+    border-radius: 15px;
+    color: #e6f1ff;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease;
+}
+
+.cap-box:hover {
+    transform: translateY(-8px);
+}
+
+/* Hometown Page */
+
+.hero-hometown {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 150px;
+    padding: 100px 0;
+    text-align: right;
+    min-height: 100vh;
+
+    background: 
+    linear-gradient(rgba(10, 25, 47, 0.8), rgba(10, 25, 47, 0.7)),
+    url("../images/surabaya.png") center/cover no-repeat; 
+}
+
+.hero-hometown h1 {
+    font-size: 4rem;
+    font-weight: bold;
+    color: #64FFDA;
+    font-family: 'Poppins', sans-serif;
+}
+
+.hero-hometown p {
+    font-size: 1.75rem;
+    color: #ccd6f6;
+    font-family: 'Times New Roman', Times, serif
+}
+
+/* Highlights */
+.highlights-hometown {
+    margin-top: 50px;
+}
+
+.highlight-text-hometown {
+    flex: 1;
+    color: #e6f1ff;
+}
+
+.highlight-text-hometown h2 {
+    color: #64FFDA;
+    font-size: 2.5rem;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    font-weight: bold;
+    font-family: "Poppins", sans-serif;
+}
+
+.highlight-text-hometown p {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    color: #ccd6f6;
+}
+
+.highlight-img-hometown img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+
+/* Modal overlay */
+.custom-modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.7);
+    backdrop-filter: blur(4px);
+}
+
+/* Modal box */
+.modal-content {
+    background: #112240;
+    color: #e6f1ff;
+    margin: 8% auto;
+    padding: 20px;
+    width: 60%;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+    animation: fadeIn 0.3s ease;
+    position: relative;
+}
+
+/* Modal text & img */
+.modal-content h2 {
+    color: #64FFDA;
+    margin-bottom: 15px;
+}
+.modal-content img {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    border: 2px solid #64FFDA;
+}
+
+/* Close button */
+.close {
+    position: absolute;
+    top: 10px; right: 15px;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #64FFDA;
+    transition: 0.2s;
+}
+.close:hover {
+    color: #fff;
+}
+
+.btn-detail {
+    background-color: #64FFDA;
+    color: #0a192f;
+    font-weight: bold;
+    border-radius: 6px;
+    padding: 6px 14px;
+    transition: 0.3s;
+}
+
+.btn-detail:hover {
+    background-color: #0389cc;
+    color: #fff;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(-20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .modal-content {
+        width: 90%;
+        margin: 20% auto;
+    }
+}
+
+/* Gallery */
+.gallery h2 {
+    color: #64FFDA;
+    font-family: "Poppins", sans-serif;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.gallery-img {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 3px solid #ccd6f6;
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.gallery-img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 25px rgba(100, 255, 218, 0.6);
+}
+
+/* Local Food Page */
+
+/* Hero */
+.hero-food {
+    background: linear-gradient(135deg, #0a192f, #112240);
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+.hero-food h1 {
+    font-size: 4rem;
+    font-weight: bold;
+    color: #64FFDA;
+    font-family: 'Poppins', sans-serif;
+}
+.hero-food p {
+    font-size: 1.5rem;
+    color: #ccd6f6;
+    font-family: 'Helvetica', Times, serif
+}
+
+
+/* Food Cards */
+.food-card {
+    background: #112240;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+.food-card:hover {
+    transform: translateY(-8px);
+}
+.food-card h4 {
+    color: #64ffda;
+    font-weight: bold;
+    font-family: "Poppins", sans-serif;
+}
+.food-card p {
+    color: #ccd6f6;
+    font-size: 0.95rem;
+    font-family: "Helvetica", Times, serif;
+}
+
+/* Food Image */
+.food-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Tourists Page */
+
+/* Hero Tourist */
+.hero-tourist {
+    background: linear-gradient(135deg, #0a192f, #112240);
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+.hero-tourist h1 {
+    font-size: 4rem;
+    font-weight: bold;
+    color: #64FFDA;
+    font-family: 'Poppins', sans-serif;
+}
+.hero-tourist p {
+    font-size: 1.5rem;
+    color: #ccd6f6;
+    font-family: 'Helvetica', Times, serif
+}
+
+.section-title {
+    color: #64ffda;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Tourist Image */
+.tourist-img {
+    height: 500px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Carousel caption */
+.carousel-caption {
+    background: rgba(10, 25, 47, 0.8);
+    border-radius: 8px;
+    padding: 10px 15px;
+}
+.carousel-caption h5 {
+    color: #64ffda;
+    font-weight: bold;
+}
+.carousel-caption p {
+    font-size: 0.95rem;
+    color: #dbe2f1;
+}
+
+/* Footer */
+footer {
+    background-color: #112240;
+    color: #e6f1ff;
+    text-align: center;
+    padding: 20px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
